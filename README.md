@@ -1,8 +1,8 @@
-# سياسة الخصوصية — قطع النت
+# سياسة الخصوصية — بوابة النت
 
-**آخر تحديث:** 27 نوفمبر 2026
+**آخر تحديث:** 28 نوفمبر 2026
 
-«قطع النت» (`com.alqaddi.cutnet`) تطبيق أندرويد يتيح لك اختيار التطبيقات التي يُسمح لها باستخدام الإنترنت على هاتفك.
+«بوابة النت» (`com.alqaddi.netgate`) تطبيق أندرويد يتيح لك اختيار التطبيقات التي يُسمح لها باستخدام الإنترنت على هاتفك.
 
 ## الخلاصة
 
@@ -49,11 +49,11 @@
 
 ---
 
-# Privacy Policy — Cut Net
+# Privacy Policy — Net Gate
 
-**Last updated:** November 27, 2026
+**Last updated:** November 28, 2026
 
-Cut Net (`com.alqaddi.cutnet`) is an Android app that lets you choose which apps may use the internet on your phone.
+Net Gate (`com.alqaddi.netgate`) is an Android app that lets you choose which apps may use the internet on your phone.
 
 ## Summary
 
